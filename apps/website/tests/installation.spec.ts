@@ -12,7 +12,14 @@ test("download pages show truthful availability and keep setup off the website",
     ).toHaveCount(0);
     await expect(
       page.locator('main a[href$=".exe"], main a[href$=".tar.gz"]'),
-    ).toHaveCount(0);
+    ).toHaveCount(2);
+    for (const extension of [".exe", ".tar.gz"]) {
+      const link = page.locator(`main a[download][href$="${extension}"]`);
+      await expect(link).toBeVisible();
+      const download = page.waitForEvent("download");
+      await link.click();
+      expect((await download).suggestedFilename()).toContain(extension);
+    }
     await expect(page.locator("main button[disabled]")).toHaveCount(0);
     await expect(page.locator('main a[href$="/hardware"]')).toBeVisible();
     await page.locator('main a[href$="/hardware"]').click();

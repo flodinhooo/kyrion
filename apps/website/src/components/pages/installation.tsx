@@ -3,6 +3,19 @@ import { github, href, type Dictionary, type Locale } from "@/lib/site";
 import { installers } from "@/lib/releases";
 import { Container, PageHero } from "../site-ui";
 
+const previewFiles = [
+  {
+    platform: "Windows x64",
+    file: "kyrion-installer-0.0.0-dev.20261126.16-windows-amd64.exe",
+    sha256: "88818d89c6f5f3b63c200f452aa24ee08c5eced432b327f14a673603ed3c79a7",
+  },
+  {
+    platform: "Debian 13 x64",
+    file: "kyrion-installer-0.0.0-dev.20261126.14-linux-amd64.tar.gz",
+    sha256: "37d2773545c1194b4894794330238d7a2f4e8cf1197b5c1b6486d3445d9299e6",
+  },
+];
+
 export function DownloadPage({ t, locale }: { t: Dictionary; locale: Locale }) {
   const content = t.download;
   return (
@@ -10,6 +23,29 @@ export function DownloadPage({ t, locale }: { t: Dictionary; locale: Locale }) {
       <PageHero {...content} />
       <Container className="space-y-12 py-14">
         <p className="max-w-3xl text-lg leading-8">{content.localOnly}</p>
+        <section aria-labelledby="installer-previews" className="space-y-5">
+          <h2 id="installer-previews" className="text-2xl font-medium">
+            {content.previewTitle}
+          </h2>
+          <p className="max-w-3xl leading-7">{content.previewDescription}</p>
+          <ul className="grid gap-5 md:grid-cols-2">
+            {previewFiles.map(({ platform, file, sha256 }) => (
+              <li
+                key={file}
+                className="min-w-0 space-y-3 rounded-xl border border-border p-6"
+              >
+                <a
+                  className="inline-flex min-h-11 items-center underline"
+                  href={`/installer-previews/${file}`}
+                  download
+                >
+                  {platform} · {content.download}
+                </a>
+                <p className="break-all font-mono text-xs">SHA-256: {sha256}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
         <section aria-labelledby="installer-releases" className="space-y-5">
           <h2 id="installer-releases" className="text-2xl font-medium">
             {content.versions}

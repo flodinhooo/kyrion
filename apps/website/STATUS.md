@@ -1,5 +1,9 @@
 # Website integration and readiness audit
 
+The download page offers two unsigned installer previews for browser download
+and launch testing. The preview files are served by the website at versioned
+URLs. Fresh provisioning still requires a separately supplied runtime bundle.
+
 **Current publication, 2026-11-13:** `eb07775` is deployed successfully. Live DE/EN
 field correction, mobile layout, runtime-error and API-boundary checks passed.
 The owner confirmed personal login/local linking and installation display. Contact
