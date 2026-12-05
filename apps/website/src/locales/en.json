@@ -818,7 +818,7 @@
     "localOnly": "Download here, then configure Kyrion on your own device. Accounts, Spaces, devices and integrations are set up in the installer and managed locally afterward. This website does not collect your installation configuration.",
     "versions": "Published installer versions",
     "previewTitle": "Installer previews",
-    "previewDescription": "Use these unsigned previews to test downloading and launching the installer. A full fresh installation requires a separately supplied runtime bundle.",
+    "previewDescription": "Double-click the Windows download to open the graphical setup wizard. These previews are unsigned. A full fresh installation requires a separately supplied runtime bundle.",
     "unpublished": "No accepted installer release has been published yet. Development builds are not offered as supported public downloads. Windows provisioning and platform acceptance are still being completed.",
     "download": "Download installer",
     "releaseNotes": "Release notes",

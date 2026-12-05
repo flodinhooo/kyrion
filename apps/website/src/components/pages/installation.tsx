@@ -6,8 +6,8 @@ import { Container, PageHero } from "../site-ui";
 const previewFiles = [
   {
     platform: "Windows x64",
-    file: "kyrion-installer-0.0.0-dev.20261126.16-windows-amd64.exe",
-    sha256: "88818d89c6f5f3b63c200f452aa24ee08c5eced432b327f14a673603ed3c79a7",
+    file: "kyrion-installer-0.0.0-dev.20261205.4-windows-amd64-setup.exe",
+    sha256: "300b9cecfba42e15caa846d911d7d738c5215128b6c14053328aba8238f971d5",
   },
   {
     platform: "Debian 13 x64",
