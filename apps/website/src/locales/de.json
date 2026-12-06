@@ -818,7 +818,7 @@
     "localOnly": "Hier herunterladen, danach auf deinem eigenen Gerät einrichten. Konto, Space, Geräte und Integrationen werden im Installer eingerichtet und anschliessend lokal verwaltet. Diese Website erfasst keine Installationskonfiguration.",
     "versions": "Veröffentlichte Installer-Versionen",
     "previewTitle": "Installer zum Testen",
-    "previewDescription": "Der Windows-Download öffnet per Doppelklick einen grafischen Setup-Assistenten. Diese Vorabversionen sind unsigniert. Für eine vollständige Neuinstallation ist ein separat bereitgestelltes Laufzeitpaket erforderlich.",
+    "previewDescription": "Der Windows-Download öffnet per Doppelklick einen grafischen Setup-Assistenten. Nach deiner Bestätigung lädt und prüft er das signierte Laufzeitpaket automatisch. Die Setup-Datei ist noch unsigniert. Für Debian ist weiterhin ein separates Laufzeitpaket erforderlich.",
     "unpublished": "Es wurde noch kein freigegebener Installer veröffentlicht. Entwicklungsstände werden nicht als unterstützte öffentliche Downloads angeboten. Windows-Installation und Plattformabnahme werden noch vervollständigt.",
     "download": "Installer herunterladen",
     "releaseNotes": "Versionshinweise",
